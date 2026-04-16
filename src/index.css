@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    .print-only {
+      display: block !important;
+    }
+    body {
+      background: white !important;
+      color: black !important;
+      font-size: 10pt !important;
+    }
+    .page-break {
+      page-break-after: always;
+    }
+  }
+}
+
+.print-only {
+  display: none;
+}
+
